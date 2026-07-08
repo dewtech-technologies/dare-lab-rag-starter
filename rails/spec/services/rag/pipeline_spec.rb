@@ -6,9 +6,9 @@ require "spec_helper"
 # (the pipeline core raises NotImplementedError). Make them pass — without
 # editing this file.
 #
-# The FakeEmbedder is deterministic, so retrieval outcomes here are stable.
-RSpec.describe RagPipeline do
-  let(:embedder) { FakeEmbedder.new }
+# Rag::FakeEmbedder is deterministic, so retrieval outcomes here are stable.
+RSpec.describe Rag::Pipeline do
+  let(:embedder) { Rag::FakeEmbedder.new }
   subject(:pipeline) { described_class.new(embedder: embedder) }
 
   describe "#chunk (chunking with overlap)" do

@@ -1,0 +1,7 @@
+# Core lab: only pytest is required to make the specs green.
+pytest>=8.0
+
+# Optional FastAPI surface (app/main.py). Not needed for the lab core.
+fastapi>=0.110
+httpx>=0.27
+uvicorn>=0.29

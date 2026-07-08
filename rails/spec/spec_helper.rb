@@ -1,10 +1,9 @@
 # frozen_string_literal: true
 
-$LOAD_PATH.unshift File.expand_path("../lib", __dir__)
-
-require "rag_pipeline"
-require "fake_embedder"
-require "cosine"
+# Boot the (minimal) Rails app so Zeitwerk autoloads app/services/rag/*.
+# No database is used — this only activates autoloading and ActiveSupport.
+ENV["RAILS_ENV"] ||= "test"
+require_relative "../config/environment"
 
 RSpec.configure do |config|
   config.expect_with :rspec do |expectations|

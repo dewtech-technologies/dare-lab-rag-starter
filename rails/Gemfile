@@ -1,0 +1,11 @@
+source "https://rubygems.org"
+
+ruby ">= 3.1"
+
+# Minimal Rails app — enough to boot Zeitwerk autoloading for the RAG services.
+# No ActiveRecord / database is required for this lab.
+gem "rails", "~> 7.1"
+
+group :development, :test do
+  gem "rspec", "~> 3.13"
+end
